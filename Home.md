@@ -7,9 +7,9 @@ With each player-bunny step the evil invaders will make their step. Their societ
  - Any live cell with more than three live neighbours dies, as if by overcrowding.
  - Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
 
-Only 2 levels available so far!
-
 When the invader stomps on the cell with the bunny (or the bunny is careless enough to move to the cell with the invader) the bunny dies (that's a horrifying death).
+
+Only 2 levels available so far!
 
 The web-player build archive is located [here](https://github.com/sichevoi/GameOfDeath/blob/master/web-player.zip). It should just run after unpacking (if there are no movement controls - try to re-run, the player glitches sometimes).
 
