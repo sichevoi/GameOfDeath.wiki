@@ -2,10 +2,10 @@ Welcome to the GameOfDeath wiki!
 
 Your objective is to get to the exit designated with a yellow arrow.
 With each player-bunny step the evil invaders will make their step. Their society lives according to [Convey's Game of Life](https://en.wikipedia.org/wiki/Conway%27s_Game_of_Life) rules as follows:
-1. Any live cell with fewer than two live neighbours dies, as if caused by under-population.
-2. Any live cell with two or three live neighbours lives on to the next generation.
-3. Any live cell with more than three live neighbours dies, as if by overcrowding.
-4. Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
+ - Any live cell with fewer than two live neighbours dies, as if caused by under-population.
+ - Any live cell with two or three live neighbours lives on to the next generation.
+ - Any live cell with more than three live neighbours dies, as if by overcrowding.
+ - Any dead cell with exactly three live neighbours becomes a live cell, as if by reproduction.
 
 Only 2 levels available so far!
 
